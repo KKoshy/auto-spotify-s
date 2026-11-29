@@ -1,6 +1,0 @@
-2026-11-28 16:33:18 [    INFO] Validating login
-2026-11-28 16:33:19 [    INFO] Logging in as asdofnsdoin@gmail.com
-2026-11-28 16:33:22 [    INFO] Retrying libs.ui.login_page.LoginPage._login_user in 30.0 seconds as it raised SystemError: Unexpected error.
-2026-11-28 16:33:55 [    INFO] Retrying libs.ui.login_page.LoginPage._login_user in 30.0 seconds as it raised SystemError: Unexpected error.
-2026-11-28 16:34:27 [    INFO] Retrying libs.ui.login_page.LoginPage._login_user in 30.0 seconds as it raised SystemError: Unexpected error.
-2026-11-28 16:35:00 [    INFO] Retrying libs.ui.login_page.LoginPage._login_user in 30.0 seconds as it raised SystemError: Unexpected error.
