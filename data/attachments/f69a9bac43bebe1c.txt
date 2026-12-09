@@ -1,1 +1,0 @@
-2026-12-08 19:59:26 [    INFO] skip test_user_nav_bar because it depends on login
