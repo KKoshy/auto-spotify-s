@@ -1,0 +1,1 @@
+2026-12-12 01:01:06 [    INFO] Checking for Safety and Privacy Center link

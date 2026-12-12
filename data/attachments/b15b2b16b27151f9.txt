@@ -1,1 +1,0 @@
-2026-12-11 00:56:06 [    INFO] Checking for Home button state.

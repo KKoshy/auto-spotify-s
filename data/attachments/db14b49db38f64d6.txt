@@ -1,2 +1,0 @@
-2026-12-11 01:00:17 [    INFO] Validating login with no username
-2026-12-11 01:00:18 [    INFO] Validating presence of username error
