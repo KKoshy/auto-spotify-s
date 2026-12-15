@@ -1,2 +1,0 @@
-2026-12-13 23:24:35 [    INFO] Validating login
-2026-12-13 23:24:37 [    INFO] Logging in as asdofnsdoin@gmail.com

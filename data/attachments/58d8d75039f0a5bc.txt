@@ -1,1 +1,0 @@
-2026-12-13 23:25:50 [    INFO] Validating login with no username
