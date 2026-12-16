@@ -1,3 +1,0 @@
-2026-12-16 03:23:59 [    INFO] Validating login
-2026-12-16 03:24:02 [    INFO] Logging in as asdofnsdoin@gmail.com
-2026-12-16 03:24:05 [    INFO] Retrying libs.ui.login_page.LoginPage._login_user in 30.0 seconds as it raised SystemError: Unexpected error.
