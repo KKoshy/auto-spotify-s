@@ -1,1 +1,0 @@
-2026-12-16 18:34:17 [    INFO] Checking for Support button
