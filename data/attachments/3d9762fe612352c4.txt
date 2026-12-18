@@ -1,0 +1,1 @@
+2026-12-18 14:37:58 [    INFO] skip test_logout because it depends on login

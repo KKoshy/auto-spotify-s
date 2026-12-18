@@ -1,0 +1,1 @@
+2026-12-18 14:34:26 [    INFO] skip test_add_playlist_items because it depends on follow
