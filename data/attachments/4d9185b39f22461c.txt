@@ -1,1 +1,0 @@
-2026-12-24 15:18:31 [    INFO] Checking for About Ads link
