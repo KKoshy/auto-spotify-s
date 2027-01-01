@@ -1,0 +1,1 @@
+2027-01-01 16:15:53 [    INFO] Checking for Premium button

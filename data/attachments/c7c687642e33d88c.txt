@@ -1,0 +1,1 @@
+2027-01-01 16:19:03 [    INFO] skip test_user_nav_bar because it depends on login

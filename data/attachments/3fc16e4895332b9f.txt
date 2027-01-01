@@ -1,0 +1,9 @@
+2027-01-01 16:15:40 [    INFO] Verifying negative case of Artist API
+2027-01-01 16:15:40 [    INFO] ********************************************************************************
+2027-01-01 16:15:40 [    INFO] Request URL: https://api.spotify.com/v1/artists/None
+2027-01-01 16:15:40 [    INFO] Request Method: GET
+2027-01-01 16:15:40 [    INFO] Status Code: 403
+2027-01-01 16:15:40 [    INFO] Request Body: None
+2027-01-01 16:15:40 [    INFO] Response Headers: {'cache-control': 'private, max-age=0', 'vary': 'origin', 'content-encoding': 'zstd', 'Content-Length': '118', 'server-timing': 'edge;dur=4', 'strict-transport-security': 'max-age=31536000', 'x-content-type-options': 'nosniff', 'alt-svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000, h3=":443"; ma=2592000', 'date': 'Fri, 01 Jan 2027 16:15:40 GMT', 'server': 'envoy', 'via': 'HTTP/2 edgeproxy, 1.1 google'}
+2027-01-01 16:15:40 [    INFO] Skipping response JSON
+2027-01-01 16:15:40 [    INFO] ********************************************************************************
